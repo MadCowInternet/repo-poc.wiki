@@ -1,4 +1,4 @@
-Product 1#
+#Product 1#
 
 This page is the top-level wiki entry for the POC product.
 
