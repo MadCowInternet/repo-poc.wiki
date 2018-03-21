@@ -1,0 +1,2 @@
+So the wiki functionality is allows us to create pages, but there is no hierarchy. It's a flat wiki structure.
+Unless there's something I've not spotted that allows me to move pages and create them underneath another page.
